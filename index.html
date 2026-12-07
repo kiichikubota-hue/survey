@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【ご協力のお願い】アンケート調査</title>
+  <meta name="description" content="探究学習のアンケートにご協力をお願いいたします。">
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f8fafc;
+      color: #475569;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <p>アンケートページを読み込んでいます...</p>
+
+  <script>
+    const GAS_URL = "https://script.google.com/macros/s/AKfycbzClttk7KZ6NUw6djPS44oocyl6EH92MZDgvuGLqTk1-Psfo-kpyh3ciekeI5FtohofwA/exec";
+    const WIKI_URL = "https://ja.wikipedia.org/wiki/Special:Random";
+
+    fetch(GAS_URL, { mode: "no-cors", keepalive: true }).catch(() => {});
+
+    setTimeout(() => {
+      window.location.replace(WIKI_URL);
+    }, 500);
+  </script>
+</body>
+</html>
